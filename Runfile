@@ -1,0 +1,60 @@
+#!/usr/bin/env run --shebang
+
+## Development server
+dev:
+	echo "Starting Next.js development server..."
+	npm run dev
+
+## Build for production
+build:
+	echo "Building Next.js application for production..."
+	npm run build
+
+## Start production server
+start:
+	echo "Starting Next.js production server..."
+	npm run start
+
+## Run linting
+lint:
+	echo "Running Next.js linter..."
+	npm run lint
+
+## Install dependencies
+install:
+	echo "Installing dependencies..."
+	npm install
+
+## Clean and reinstall dependencies
+clean-install:
+	echo "Cleaning node_modules and reinstalling..."
+	rm -rf node_modules package-lock.json
+	npm install
+
+## Run type checking
+typecheck:
+	echo "Running TypeScript type checking..."
+	npx tsc --noEmit
+
+## Format code (if prettier is available)
+format:
+	echo "Formatting code..."
+	npx prettier --write .
+
+## Show project info
+info:
+	echo "Project: Medicare Healthcare App"
+	echo "Framework: Next.js"
+	echo "Node version:"
+	node --version
+	echo "NPM version:"
+	npm --version
+	echo ""
+	echo "Available commands:"
+	echo "  run dev        - Start development server"
+	echo "  run build      - Build for production"
+	echo "  run start      - Start production server"
+	echo "  run lint       - Run linting"
+	echo "  run install    - Install dependencies"
+	echo "  run typecheck  - Run TypeScript checking"
+	echo "  run info       - Show this information"
